@@ -1,0 +1,20 @@
+Jordan Lee
+Backend Software Engineer
+
+Summary
+Backend engineer with 3 years of experience building Python services, REST APIs, SQL-backed features, and internal automation tools. Comfortable with Docker, GitHub Actions, unit testing, and collaborating with product teams in Agile environments.
+
+Experience
+Software Engineer, Nimbus Labs
+- Built FastAPI services for customer onboarding workflows using Python, PostgreSQL, and Redis.
+- Added pytest coverage and CI checks in GitHub Actions, reducing production regressions during weekly releases.
+- Containerized local development with Docker and documented setup steps for new engineers.
+- Improved API latency by optimizing SQL queries and adding Redis caching for common lookups.
+
+Projects
+Application Metrics Dashboard
+- Developed a React dashboard that consumed REST endpoints and displayed job status metrics.
+- Designed a lightweight SQLite schema for tracking entities and status transitions.
+
+Skills
+Python, FastAPI, SQL, PostgreSQL, Redis, Docker, Git, GitHub Actions, CI/CD, REST API, React, Linux, Testing, Agile

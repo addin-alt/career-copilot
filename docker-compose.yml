@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      CAREER_COPILOT_DB_PATH: /app/career_copilot.db
+    volumes:
+      - career-copilot-data:/app
+
+volumes:
+  career-copilot-data:

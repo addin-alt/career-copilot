@@ -1,0 +1,12 @@
+[
+  {
+    "company": "Acme AI",
+    "role": "Backend Engineer",
+    "description": "We are hiring a Backend Engineer. Required experience with Python, FastAPI, SQL, REST APIs, Docker, testing, and CI/CD. The engineer will design scalable services, write unit tests, collaborate in Agile teams, and maintain cloud deployments. Preferred experience with AWS, PostgreSQL, Redis, system design, and microservices."
+  },
+  {
+    "company": "CloudCart",
+    "role": "Full Stack Engineer",
+    "description": "CloudCart needs a Full Stack Engineer with JavaScript, TypeScript, React, Next.js, Node.js, SQL, testing, and Git experience. Preferred skills include AWS, Docker, GraphQL, and system design. The role involves building customer-facing commerce workflows and improving frontend performance."
+  }
+]
